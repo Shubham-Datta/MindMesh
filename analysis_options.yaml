@@ -1,0 +1,33 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+analyzer:
+  language:
+    strict-inference: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    - always_declare_return_types
+    - annotate_overrides
+    - avoid_init_to_null
+    - avoid_redundant_argument_values
+    - avoid_relative_lib_imports
+    - avoid_types_on_closure_parameters
+    - cancel_subscriptions
+    - hash_and_equals
+    - prefer_collection_literals
+    - prefer_const_constructors
+    - prefer_const_literals_to_create_immutables
+    - prefer_final_fields
+    - prefer_is_not_empty
+    - prefer_single_quotes
+    - type_init_formals
+    - unnecessary_this
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options
