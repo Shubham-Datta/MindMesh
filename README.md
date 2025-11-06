@@ -15,14 +15,13 @@ An offline-first Flutter app for managing interconnected knowledge entries as a 
 1. Clone the repo.
 2. Run `flutter pub get`.
 3. (Optional) Configure MongoDB for persistent sync on mobile/desktop.
-   - Create a `.env` file (not committed) using `.env.example` as a guide.
+   - Create a `.env` file (not committed).
    - Or pass secrets via `--dart-define` at runtime.
 4. Run `flutter run` on emulator/device.
 
 ## Architecture
 - Models: Data structures.
 - Services: Business logic.
-- Screens/Widgets: UI.
 - Screens/Widgets: UI.
 
 ## Testing
